@@ -1,4 +1,4 @@
-package com.example.spring_tutorial.global;
+package com.example.spring_tutorial.global.entity;
 
 
 import jakarta.persistence.Column;
